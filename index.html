@@ -4173,15 +4173,15 @@ display: none;
                 <div class="row">
                  <div class="col-xs-12 col-md-6 col-sm-5 tablet-width-form-1 full-width-multi-column">
                   <div class="form-heading">
-                   <h4 class="h4-heading">Sign up now to receive the latest conference updates</h4>
-                   <p class="sub-heading">Be the first to hear about 2026 conference topics and tracks.</p>
+                   <h4 class="h4-heading">Fully expensed travel and lodging opportunity! </h4>
+                   <p class="sub-heading">The first 500 downloaded and submitted applications will receive fully expensed travel and lodging at no additional cost.</p>
                   </div>
                  </div>
                  <div class="col-xs-12 col-md-6 col-sm-7 tablet-width-form-1 full-width-multi-column">
                   <div class="email-field-wrapper">
-                   <div class="form-one full-width-multi-column email-container"><span class="field-container"> <label for="email-address">Work Email</label> <input id="email-address" class="form-control step-one-form-control emailAddress optedinfield" type="email" name="emailAddress" data-validator="email" inputmode="email" errormessage="Please enter a valid business email address." minlength="1" required="" data-ddg-inputtype="identities.emailAddress" data-ddg-autofill="true" style="background-size: auto 24px !important; background-position: right center !important; background-repeat: no-repeat !important; background-origin: content-box !important; background-image: url(&quot;chrome-extension://bkdgflcldnnnapblkhphbgpggdiikppg/img/logo-small.svg&quot;) !important; transition: background !important;"> <span class="icon gcom-icon-check-circle"></span> </span> <span class="field-container personType"> <label for="poID">Person Type</label> <input id="poID" class="form-control poID optedinfield" type="text" name="poID" data-ddg-inputtype="unknown"> <span class="icon gcom-icon-check-circle"></span> </span> <input type="hidden" name="profileComplete" value="false" class="profileComplete"> <input type="hidden" name="optinStatus" value="false" class="optinStatus">
+                   <div class="form-one full-width-multi-column email-container"><span class="field-container"> <label for="email-address">Work EmailD</label> <input id="email-address" class="form-control step-one-form-control emailAddress optedinfield" type="email" name="emailAddress" data-validator="email" inputmode="email" errormessage="Please enter a valid business email address." minlength="1" required="" data-ddg-inputtype="identities.emailAddress" data-ddg-autofill="true" style="background-size: auto 24px !important; background-position: right center !important; background-repeat: no-repeat !important; background-origin: content-box !important; background-image: url(&quot;chrome-extension://bkdgflcldnnnapblkhphbgpggdiikppg/img/logo-small.svg&quot;) !important; transition: background !important;"> <span class="icon gcom-icon-check-circle"></span> </span> <span class="field-container personType"> <label for="poID">Person Type</label> <input id="poID" class="form-control poID optedinfield" type="text" name="poID" data-ddg-inputtype="unknown"> <span class="icon gcom-icon-check-circle"></span> </span> <input type="hidden" name="profileComplete" value="false" class="profileComplete"> <input type="hidden" name="optinStatus" value="false" class="optinStatus">
                    </div>
-                   <div class="form-one email-check"><button type="submit" class="btn btBtn btnNormalWidth action-button step-one-action-button form-submit-button button-gray" id="continue" errormessage="All fields are required."> <i class="gcom-icon-refresh icon-spinner" id="eloqua-final-submit-loading"></i> Continue </button>
+                   <div class="form-one email-check"><button type="button" class="btn btBtn btnNormalWidth action-button step-one-action-button form-submit-button button-gray" id="continue" errormessage="All fields are required."> <i class="gcom-icon-refresh icon-spinner" id="eloqua-final-submit-loading" style="display:none"></i>Download</button>
                    </div>
                   </div>
                   <div class="row privacy-policy col-md-8 col-sm-8 col-xs-12 privacy-text-width-full">
@@ -4197,7 +4197,22 @@ display: none;
                  </div>
                 </div>
                </form>
-               <form id="submit-form" data-index="2" class="submitForm validator hidden" data-form="otherEloqua" data-custom-type="campaign"><span class="field-container personType"> <label for="poID">Person Type</label> <input id="poID" class="form-control poID optedinfield" type="text" name="poID" data-ddg-inputtype="unknown"> <span class="icon gcom-icon-check-circle"></span> </span>
+                             <form id="submit-form" data-index="2" class="submitForm validator hidden" data-form="otherEloqua" data-custom-type="campaign"><span class="field-container personType"> <label for="poID">Person Type</label> <input id="poID" class="form-control poID optedinfield" type="text" name="poID" data-ddg-inputtype="unknown"> <span class="icon gcom-icon-check-circle"></span> </span>
+                             <script>
+                             (function(){
+                                 var btn = document.getElementById('continue');
+                                 if(!btn) return;
+                                 btn.addEventListener('click', function(e){
+                                     var pdfUrl = './assets/whitepaper.pdf';
+                                     var a = document.createElement('a');
+                                     a.href = pdfUrl;
+                                     a.download = 'whitepaper.pdf';
+                                     document.body.appendChild(a);
+                                     a.click();
+                                     a.remove();
+                                 });
+                             })();
+                             </script>
                 <div class="submit-form row">
                  <div class="col-md-4 col-xs-12 full-width-multi-column">
                   <div class="form-heading">
